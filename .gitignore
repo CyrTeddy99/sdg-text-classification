@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ------------------------------------------------------------
+# Project files that must never be committed
+# ------------------------------------------------------------
+# Dataset (download it from Zenodo with notebook 01)
+*.tsv
+osdg*.csv
+data/osdg_clean_split.csv
+
+# Model weights and embeddings (produced by notebooks 02 to 04)
+models/
+embeddings/
+*.joblib
+*.npy
+*.safetensors
+*.bin
+*.pt
+checkpoint-*/
+
+# Secrets (.env is already ignored above)
+*.key
