@@ -1,0 +1,7 @@
+variant,seed,val_macro_f1,test_macro_f1
+A. all accepted labels,42,0.8395,0.8616
+B. high-confidence only,42,0.8544,0.8682
+A. all accepted labels,1,0.8414,0.8635
+B. high-confidence only,1,0.8509,0.8675
+A. all accepted labels,2,0.8414,0.868
+B. high-confidence only,2,0.8458,0.863

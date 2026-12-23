@@ -1,0 +1,8 @@
+model,test_macro_f1,95% CI,test_accuracy,test_top2_accuracy,ms_per_text,model_size_MB,val_macro_f1,hardware
+"TF-IDF (1,2)-grams + LR",0.8385,"[0.800, 0.857]",0.8594,0.9474,1.52,34.7,0.821,CPU
+minilm embeddings + LR,0.8555,"[0.823, 0.872]",0.8771,0.9543,1.85,91.0,0.8165,GPU T4
+mpnet embeddings + LR,0.8724,"[0.840, 0.888]",0.8899,0.9614,9.79,438.1,0.837,GPU T4
+bge embeddings + LR,0.868,"[0.834, 0.884]",0.8893,0.9624,8.83,438.1,0.8412,GPU T4
+RoBERTa-base fine-tuned (all accepted labels),0.8616,"[0.826, 0.878]",0.8865,0.9543,3.92,502.2,0.8395,GPU T4
+RoBERTa-base fine-tuned (high-confidence labels only),0.8682,"[0.832, 0.885]",0.8886,0.9561,3.3,502.2,0.8544,GPU T4
+RoBERTa-base fine-tuned (confidence-weighted loss),0.8648,"[0.826, 0.882]",0.8902,0.9611,3.14,502.2,0.8432,GPU T4

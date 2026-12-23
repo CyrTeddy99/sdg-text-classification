@@ -1,0 +1,5 @@
+{
+  "model": "mpnet + LR",
+  "temperature": 0.804,
+  "confidence_threshold": 0.76
+}
