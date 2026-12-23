@@ -1,0 +1,20 @@
+# Libraries used by the notebooks (run on Google Colab, December 2026).
+# Colab already provides most of them; the notebooks install langdetect,
+# bitsandbytes, gradio, pypdf and python-docx themselves.
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+joblib
+langdetect
+torch
+transformers>=5
+datasets
+accelerate
+sentence-transformers
+bitsandbytes
+gradio
+pypdf
+python-docx
